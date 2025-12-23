@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آنلاین شاپ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="top-header">
+            <div class="container">
+                <div class="logo">
+                    <h1>دیجی‌شاپ</h1>
+                </div>
+                <div class="search-box">
+                    <input type="text" placeholder="جستجو در دیجی‌شاپ...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="user-actions">
+                    <a href="#" class="login-btn">
+                        <i class="fas fa-user"></i>
+                        ورود به حساب کاربری
+                    </a>
+                    <a href="#" class="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        سبد خرید
+                        <span class="cart-count">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li><a href="#"><i class="fas fa-mobile-alt"></i> گوشی موبایل</a></li>
+                    <li><a href="#"><i class="fas fa-laptop"></i> لپ تاپ</a></li>
+                    <li><a href="#"><i class="fas fa-tshirt"></i> پوشاک</a></li>
+                    <li><a href="#"><i class="fas fa-home"></i> لوازم خانگی</a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> کتاب و لوازم تحریر</a></li>
+                    <li><a href="#"><i class="fas fa-gamepad"></i> اسباب بازی</a></li>
+                    <li><a href="#"><i class="fas fa-utensils"></i> سوپرمارکت</a></li>
+                    <li><a href="#" class="more-btn">بیشتر <i class="fas fa-chevron-down"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <section class="slider-section">
+        <div class="container">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="https://picsum.photos/1200/400?random=1" alt="تبلیغ ۱">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://picsum.photos/1200/400?random=2" alt="تبلیغ ۲">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="https://picsum.photos/1200/400?random=3" alt="تبلیغ ۳">
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">دسته‌بندی‌ها</h2>
+            <div class="categories-grid">
+                <div class="category-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>موبایل</span>
+                </div>
+                <div class="category-item">
+                    <i class="fas fa-laptop"></i>
+                    <span>لپ‌تاپ</span>
+                </div>
+                <div class="category-item">
+                    <i class="fas fa-headphones"></i>
+                    <span>هدفون</span>
+                </div>
+                <div class="category-item">
+                    <i class="fas fa-tshirt"></i>
+                    <span>پوشاک</span>
+                </div>
+                <div class="category-item">
+                    <i class="fas fa-home"></i>
+                    <span>خانه و آشپزخانه</span>
+                </div>
+                <div class="category-item">
+                    <i class="fas fa-book"></i>
+                    <span>کتاب</span>
+                </div>
+                <div class="category-item">
+                    <i class="fas fa-gamepad"></i>
+                    <span>بازی</span>
+                </div>
+                <div class="category-item">
+                    <i class="fas fa-car"></i>
+                    <span>خودرو</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="special-offers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">پیشنهادهای ویژه</h2>
+                <a href="#" class="see-all">مشاهده همه <i class="fas fa-arrow-left"></i></a>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <span class="discount-badge">15%</span>
+                    <div class="product-image">
+                        <img src="https://picsum.photos/200/200?random=4" alt="محصول">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">گوشی موبایل سامسونگ گلکسی A73</h3>
+                        <div class="product-price">
+                            <span class="current-price">۱۲,۵۰۰,۰۰۰ تومان</span>
+                            <span class="old-price">۱۴,۸۰۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(۴۲)</span>
+                        </div>
+                        <button class="add-to-cart">افزودن به سبد خرید</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <span class="discount-badge">10%</span>
+                    <div class="product-image">
+                        <img src="https://picsum.photos/200/200?random=5" alt="محصول">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">لپ‌تاپ اچ‌پی ۱۵ اینچ</h3>
+                        <div class="product-price">
+                            <span class="current-price">۳۲,۰۰۰,۰۰۰ تومان</span>
+                            <span class="old-price">۳۵,۵۰۰,۰۰۰ تومان</span>
+                        </div>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <i class="far fa-star"></i>
+                            <span>(۲۸)</span>
+                        </div>
+                        <button class="add-to-cart">افزودن به سبد خرید</button>
+                    </div>
+                </div>    
+            </div>
+        </div>
+    </section>
+
+    <!-- timer -->
+    <section class="amazing-offer">
+        <div class="container">
+            <div class="offer-header">
+                <div class="offer-title">
+                    <i class="fas fa-bolt"></i>
+                    <h2>پیشنهاد شگفت‌انگیز</h2>
+                </div>
+                <div class="offer-timer">
+                    <span>زمان باقی‌مانده:</span>
+                    <div class="timer">
+                        <span class="hours">۰۲</span>:
+                        <span class="minutes">۴۵</span>:
+                        <span class="seconds">۱۸</span>
+                    </div>
+                </div>
+            </div>
+            <div class="offer-products">
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>با دیجی‌شاپ</h3>
+                    <p>فروشگاه اینترنتی دیجی‌شاپ با بیش از ۱۰ سال سابقه در فروش آنلاین، معتبرترین فروشگاه اینترنتی کشور است.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>دسترسی سریع</h3>
+                    <ul>
+                        <li><a href="#">پرسش‌های متداول</a></li>
+                        <li><a href="#">قوانین و مقررات</a></li>
+                        <li><a href="#">حریم خصوصی</a></li>
+                        <li><a href="#">درباره ما</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>تماس با ما</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> ۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li><i class="fas fa-envelope"></i> info@digishop.ir</li>
+                        <li><i class="fas fa-map-marker-alt"></i> تهران، خیابان ولیعصر</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>دانلود اپلیکیشن</h3>
+                    <div class="app-download">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="گوگل پلی">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="اپ استور">
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© ۱۴۰۲ کلیه حقوق برای محفوظ است.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
